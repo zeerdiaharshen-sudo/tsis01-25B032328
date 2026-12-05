@@ -1,0 +1,18 @@
+{
+  "student_id": "",
+  "full_name": "Agarsyn Zerde",
+  "group": "",
+  "site_url": "",
+  "repo_url": "",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude",
+  "vibe_project_url": "",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "No contact form: contact is by click-to-reveal email only.",
+    "No student projects published yet; the Projects block says so.",
+    "Course descriptions are short topic summaries written from course titles.",
+    "Manual tests on real devices and with another person are recorded as PENDING until done."
+  ]
+}

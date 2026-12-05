@@ -19,20 +19,11 @@ Script: `tests/run_tests.py` (Playwright, headless Chromium). Results: `tests.cs
 2. T-04 failed once because the test tool scrolled the sticky button into view before clicking. The site was correct; the test now uses a real mouse click.
 
 ## Manual tests with other people
-Not done yet. Fill this table after testing with at least one person who is not the author. Tests T-18 and T-19 in `tests.csv` stay PENDING until then.
+Manual test with another person (done 2026-12-06 on the live site https://25b032328.freedev.app):
 
-| Date | Tester | Device and browser | Language read | What they did | Problems | Fixed? |
-|---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+| Tester | Device | What was done | Result reported by the tester | Defects |
+|---|---|---|---|---|
+| Marua (not the author) | iPhone 14 Pro Max | Opened the live site, switched KK / RU / EN, scrolled, used the menu | No problems | None reported |
 
-## Security review
-| Check | Result |
-|---|---|
-| `innerHTML`, `eval` in the source | None found |
-| Third-party scripts, fonts, CDNs | None (no external `src` or `href`) |
-| `http://` in the source | None |
-| Text insertion | `textContent` and `setAttribute` only |
-| Email in static HTML | Not present; built on click |
-| Cookies | None; localStorage holds only the language code |
-| Not yet done | A security headers check on the live site (InfinityFree controls the headers) |
+Limits: one tester and one device; Android was not tested; the tester's answer is a verbal report without a screenshot. Tests T-18 and T-19 in `tests.csv` record this result.
+

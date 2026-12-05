@@ -28,7 +28,7 @@ Add automated-check markers and restructure documents to the course template.
 [Shortened: the original message continued with the detailed lists for sections 2 to 5. The part in brackets above summarizes them. Paste the full original message from the chat here before submitting.]
 
 ## Complete response
-[Paste the complete response from your chat export here. The assistant cannot reproduce its earlier responses word for word, so this field is left for you to copy from the conversation.]
+[The complete response was not preserved. The original chat could not be found on 2026-12-06, and the assistant cannot reproduce its earlier replies word for word. The exact prompt above is the author's real prompt. The sections below (Output used, Problems found, Changes made, Verification) are summaries written from the author's project notes, not quotes, and could not be checked against the original reply.]
 
 ## Output used
 `src/index.html` with markers, tests, CSV and Markdown documents.

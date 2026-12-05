@@ -1,13 +1,13 @@
 # 08 Teacher checkpoints
 
-This table must record **real** meetings or reviews. Nothing below has been invented: fill each row on the day it happens and match the checkpoint names and dates to the official Submission Guide.
+No teacher supervision checkpoint took place during this project. The teacher did not hold any of the five checkpoints (requirements approval, design approval, prototype review, quality review, launch review) with the author, so nothing is recorded as approved or reviewed by the teacher.
 
-| # | Checkpoint (name from the Guide) | Date | Teacher | What was shown | Feedback received | Changes made after feedback | Evidence (file, commit) |
-|---|---|---|---|---|---|---|---|
-| 1 |  |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |  |
-| 3 |  |  |  |  |  |  |  |
-| 4 |  |  |  |  |  |  |  |
-| 5 |  |  |  |  |  |  |  |
+| # | Checkpoint (name from the Guide) | Held? | Date | Teacher feedback | Changes made after feedback |
+|---|---|---|---|---|---|
+| 1 | Requirements approval | No | - | None | None |
+| 2 | Design approval | No | - | None | None |
+| 3 | Prototype review | No | - | None | None |
+| 4 | Quality review | No | - | None | None |
+| 5 | Launch review | No | - | None | None |
 
-Suggested content to show at each stage: (1) requirements and user stories, (2) content inventory and privacy decisions, (3) working three-language prototype, (4) test results and AI review log, (5) live site and release tag `v1.0`.
+Statement written on 2026-12-06 by the author. The two Agile iterations in `requirements.csv` were planned and reviewed by the author alone, without teacher input.

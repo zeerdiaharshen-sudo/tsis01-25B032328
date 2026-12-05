@@ -1,0 +1,38 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Three language buttons (data-testid lang-kk, lang-ru, lang-en) are visible in the header on every viewport.",high,1
+FR-02,FR,,"Switching language changes all visible text, alt text, aria-labels, page title, meta description and <html lang>, without reloading.",high,1
+FR-03,FR,,Switching language keeps the visitor at the same section; the choice is saved in localStorage and defaults to the browser language.,high,1
+FR-04,FR,,"The intro section (data-section=intro) shows name, role, short introduction, key facts and portrait.",high,1
+FR-05,FR,,"The education section lists KBTU (Information Systems, year 2), a Kazakhstan high school (name not published), admission to Harbin University of Science and Technology and Suzhou No. 1 High School.",high,1
+FR-06,FR,,The subjects section lists 5 completed and 5 current-semester courses with short topic descriptions and no grades.,high,1
+FR-07,FR,,"The projects section shows language levels, Chinese tutoring (2026 to present) and an honest note that projects are coming.",high,2
+FR-08,FR,,"The activities section lists reading, study trips and a gallery of single-person or no-person photos with alt text.",medium,2
+FR-09,FR,,"The plans section describes the economic-analyst goal, a possible master's degree abroad and a three-step timeline.",high,2
+FR-10,FR,,The contact section reveals the email as a mailto link only after a click; the address is not in the static HTML.,high,2
+FR-11,FR,,"A separate privacy section states that no personal data, cookies or tracking are used.",high,2
+FR-12,FR,,"Sticky navigation with anchor links, a skip link and a mobile menu button (data-testid=menu) that closes with Esc.",high,1
+NFR-01,NFR,,Performance: page weight at most 1.5 MB and no external requests.,medium,2
+NFR-02,NFR,,Responsiveness: no horizontal scroll from 320 px to 1920 px in all three languages.,high,1
+NFR-03,NFR,,"Accessibility (WCAG 2.1 AA): contrast at least 4.5:1, keyboard use, visible focus, semantic landmarks.",high,1
+NFR-04,NFR,,"Privacy: no student ID, phone, address, grades, official documents or group photos; image metadata removed.",high,1
+NFR-05,NFR,,"Compatibility: latest two versions of Chrome, Firefox, Safari and Edge; UTF-8.",medium,2
+NFR-06,NFR,,"Hosting: static files only, HTTPS, no backend, no paid service, no http:// links.",high,1
+NFR-07,NFR,,"Maintainability: kk, ru and en dictionaries have identical keys.",high,1
+NFR-08,NFR,,Security: text is written with textContent; no third-party scripts; no eval.,high,1
+US-01,US,FR-01,"As a Kazakh-speaking visitor, I want to read the site in Kazakh so that I understand everything.",high,1
+US-02,US,FR-03,"As a visitor, I want my place on the page kept when I change language so that I do not get lost.",high,1
+US-03,US,FR-12,"As a recruiter, I want to reach education and courses quickly so that I can judge the background.",high,1
+US-04,US,FR-07,"As a student looking for a Chinese tutor, I want to see her tutoring experience and how to contact her.",high,2
+US-05,US,FR-10,"As a visitor, I want to contact her safely so that her address is not exposed to bots.",high,2
+US-06,US,FR-12,"As a mobile user, I want a layout that fits my screen so that I never scroll sideways.",high,1
+US-07,US,FR-12,"As a keyboard or screen-reader user, I want to navigate without a mouse.",high,1
+US-08,US,FR-11,"As the owner, I want no sensitive data published so that my privacy is protected.",high,1
+AC-01,AC,US-01,"Given the page is in English, when I click lang-kk, then text and title are Kazakh and <html lang> is kk (same for ru and en).",high,1
+AC-02,AC,US-02,"Given I am at Education, when I switch language, then Education stays at the same place on screen; and the language is kept after reload.",high,1
+AC-03,AC,US-03,"Given I click Education in the menu, when the page scrolls, then the Education heading is visible; the eight data-section blocks exist.",high,1
+AC-04,AC,US-04,"Given I open the projects section, then I see the tutoring role (2026 to present) and a link to Contact.",high,2
+AC-05,AC,US-05,"Given I click Show email, then a mailto link appears.",high,2
+AC-06,AC,US-05,"Given the page loads, then the full email address is not in the static HTML.",high,2
+AC-07,AC,US-06,"Given a 375 px viewport, then there is no horizontal scroll and the menu opens by click and closes with Esc.",high,1
+AC-08,AC,US-07,"Given I press Tab first, then the skip link is focused with a visible outline; contrast is at least 4.5:1; images have alt.",high,1
+AC-09,AC,US-08,"Given the file is scanned, then no student ID or phone number appears and images have no metadata.",high,2

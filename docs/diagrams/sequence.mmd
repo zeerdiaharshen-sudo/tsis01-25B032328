@@ -1,0 +1,16 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Language button (data-testid)
+    participant A as App logic
+    participant D as I18N data
+    participant P as Page DOM
+    participant L as localStorage
+    V->>B: click "RU"
+    B->>A: setLang("ru")
+    A->>P: find section on screen and its offset
+    A->>D: read ru dictionary
+    D-->>A: key/value texts
+    A->>P: update text, alt, aria-label, title, meta, html lang="ru"
+    A->>P: scrollBy so the same section stays in place
+    A->>L: save "ru"
+    A-->>V: page in Russian at the same position

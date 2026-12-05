@@ -1,0 +1,13 @@
+flowchart LR
+    V([Visitor browser]) --> PAGE
+    subgraph PAGE[src/index.html - one static file]
+        S[Module 1: styles and dark mode]
+        D[Module 2: I18N data kk / ru / en]
+        A[Module 3: app logic]
+        H[HTML sections with data-section]
+    end
+    A -->|reads| D
+    A -->|textContent, setAttribute| H
+    A <-->|language code only| LS[(localStorage)]
+    A -->|builds mailto on click| M[Email link]
+    PAGE -.uploaded to.-> HOST[InfinityFree static hosting, HTTPS]

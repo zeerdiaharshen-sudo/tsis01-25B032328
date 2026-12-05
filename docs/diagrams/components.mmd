@@ -1,0 +1,8 @@
+classDiagram
+    class Page { +sections: data-section x8 }
+    class I18N { +kk: dict +ru: dict +en: dict }
+    class App { +setLang(code) +toggleMenu() +revealEmail() }
+    class Storage { +lang: string }
+    App --> I18N : reads
+    App --> Page : textContent / setAttribute
+    App --> Storage : saves language code only

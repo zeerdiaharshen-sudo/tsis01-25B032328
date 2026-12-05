@@ -1,13 +1,17 @@
 {
-  "student_id": "",
+  "student_id": "25B032328",
   "full_name": "Agarsyn Zerde",
-  "group": "",
-  "site_url": "",
-  "repo_url": "",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://25b032328.freedev.app",
+  "repo_url": "https://github.com/zeerdiaharshen-sudo/tsis01-25B032328",
   "release_tag": "v1.0",
   "vibe_platform": "Claude",
   "vibe_project_url": "",
-  "languages": ["kk", "ru", "en"],
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
   "has_auth": false,
   "known_limitations": [
     "No contact form: contact is by click-to-reveal email only.",

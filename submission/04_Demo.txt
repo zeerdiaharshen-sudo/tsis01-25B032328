@@ -1,4 +1,4 @@
-URL: https://<TODO-your-subdomain>.freedev.app
+URL: https://25b032328.freedev.app
 Commit: v1.0
 Test credentials: not required
 Known limitations: No contact form (email is shown after a click); no student projects published yet; course descriptions are short topic summaries; manual tests on real devices and with another person are recorded as PENDING until done.
